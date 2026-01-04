@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY build/libs/cms-0.0.1-SNAPSHOT.jar app.jar
 
-EXPOSE 8090
+EXPOSE 8080
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
